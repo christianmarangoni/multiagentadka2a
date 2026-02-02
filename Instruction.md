@@ -478,8 +478,8 @@ python3 -m testclient.remote_test
 Figure 8: Sample output
 
 
-## It's Challange Time !!
-Starting from the Agent Engine Service, you need to prepare a presentaiton and describe as deep as possible all the conversation interaction with real data get from the session that you have establised use Agent Engine to understand and document, already with screen shot or with other the overall conversation.
+## It's Challenge Time !!
+Starting from the Agent Engine Service, you need to prepare a presentation and describe as deep as possible all the conversation interaction with real data get from the session that you have establised use Agent Engine to understand and document, already with screen shot or with other the overall conversation.
 
 ## 10\. Create an A2A agent
 
@@ -590,7 +590,7 @@ curl -X POST   http://localhost:8001/a2a/image_scoring   -H 'Content-Type: app
   }'
 ```
 
-## It's Challange Time !!
+## It's Challenge Time !!
 In the above request,  change the prompt by changing the " **Create an image of a cat**" line in what you want to generate.
 One you run the command get the image generate here and attach to the presentation with the A2A Card 
 
